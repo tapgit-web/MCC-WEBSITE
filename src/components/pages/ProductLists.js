@@ -966,21 +966,6 @@ function ProductLists() {
                             <h2 className="cira-product-card__title">
                               {item.name}
                             </h2>
-                            <div className="cira-product-card__tags">
-                              <span className={`cira-pdf-tag ${item.pdf ? "has-pdf" : ""}`}>
-                                {item.pdf ? "PDF Datasheet Ready" : "Spec Sheet Soon"}
-                              </span>
-                              {item.applicationTable?.length > 0 && (
-                                <span className="cira-spec-tag">
-                                  {item.applicationTable.length} Application Specs
-                                </span>
-                              )}
-                              {item.specifications?.length > 0 && (
-                                <span className="cira-spec-tag">
-                                  {item.specifications.length} Specs
-                                </span>
-                              )}
-                            </div>
                           </div>
                         </Link>
                       </StaggerItem>
@@ -1010,16 +995,6 @@ function ProductLists() {
                           <h2 className="cira-product-card__title">
                             <Link to={`/product/${item.id}`}>{item.name}</Link>
                           </h2>
-                          <div className="cira-product-card__tags">
-                            <span className={`cira-pdf-tag ${item.pdf ? "has-pdf" : ""}`}>
-                              {item.pdf ? "PDF Datasheet Ready" : "Spec Sheet Soon"}
-                            </span>
-                            {item.specifications?.length > 0 && (
-                              <span className="cira-spec-tag">
-                                {item.specifications.length} Specs
-                              </span>
-                            )}
-                          </div>
                         </div>
 
                         <div className="cira-product-card__actions">
