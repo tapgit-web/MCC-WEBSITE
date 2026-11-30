@@ -590,11 +590,11 @@ const products = [
   },
   {
     id: 43,
-    name: "FlexTop 2202 Temperature Transmitter",
+    name: "Head Mount Temperature Transmitter",
     type: "Temperature Measurement",
     price: 2999,
     image: Head1,
-    description: "FlexTop 2202 is a 4...20 mA loop-powered transmitter for Pt100 sensors. Compatible with 2-, 3-, or 4-wire sensors with automatic cable resistance compensation, high accuracy better than 0.25°C, configurable damping, PC datalogging, and ATEX/IECEx hazardous area approval.",
+    description: "Head Mount temperature transmitter is a 4...20 mA loop-powered transmitter for Pt100 sensors. Compatible with 2-, 3-, or 4-wire sensors with automatic cable resistance compensation, high accuracy better than 0.25°C, configurable damping, PC datalogging, and ATEX/IECEx hazardous area approval.",
     features: [
       "4...20 mA loop-powered transmitter for Pt100 sensors",
       "Compatible with 2-, 3-, or 4-wire sensors",

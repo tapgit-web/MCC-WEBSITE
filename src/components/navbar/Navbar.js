@@ -111,7 +111,7 @@ const MEGA_NAV_CATEGORIES = [
       {
         title: "Temperature Sensors & Transmitters",
         items: [
-          { name: "FlexTop 2202 Temperature Transmitter", path: "/product/43" },
+          { name: "Head Mount Temperature Transmitter", path: "/product/43" },
           { name: "Temperature Sensor With Display", path: "/product/44" },
           { name: "Compact Temperature Transmitter", path: "/product/49" },
           { name: "Infrared Temperature Sensor With Display", path: "/product/51" },
