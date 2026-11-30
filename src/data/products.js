@@ -40,6 +40,7 @@ import feppfaLineedButterfly from "../components/images/product/valve/feppfaLine
 // Temperature
 import float1 from "../components/images/product/temperature/float.png"
 import Head1 from "../components/images/product/temperature/head.png"
+import HeadMountTransmitterImg from "../components/images/product/temperature/head_mount_temperature_transmitter.jpg"
 import TemperatureSensorDisplay from "../components/images/product/temperature/temperature_measurement.png"
 import CompactTemperatureTransmitterImg from "../components/images/product/temperature/compact_temperature_transmitter.jpg"
 import InfraredTemperatureSensorImg from "../components/images/product/temperature/infrared_temperature_sensor.jpg"
@@ -598,7 +599,7 @@ const products = [
     name: "Head Mount Temperature Transmitter",
     type: "Temperature Measurement",
     price: 2999,
-    image: Head1,
+    image: HeadMountTransmitterImg,
     description: "Head Mount temperature transmitter is a 4...20 mA loop-powered transmitter for Pt100 sensors. Compatible with 2-, 3-, or 4-wire sensors with automatic cable resistance compensation, high accuracy better than 0.25°C, configurable damping, PC datalogging, and ATEX/IECEx hazardous area approval.",
     features: [
       "4...20 mA loop-powered transmitter for Pt100 sensors",
