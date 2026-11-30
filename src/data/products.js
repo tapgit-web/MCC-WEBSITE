@@ -43,6 +43,7 @@ import Head1 from "../components/images/product/temperature/head.png"
 import TemperatureSensorDisplay from "../components/images/product/temperature/temperature_measurement.png"
 import CompactTemperatureTransmitterImg from "../components/images/product/temperature/compact_temperature_transmitter.jpg"
 import InfraredTemperatureSensorImg from "../components/images/product/temperature/infrared_temperature_sensor.jpg"
+import BoltonScrewinTemperatureSensorsImg from "../components/images/product/temperature/bolton_screwin_temperature_sensors.jpg"
 //pressure
 import CompactPressureTransmitter from "../components/images/product/pressure/Compact_Pressure_Transmitter.png"
 import HighAccuracyPressureTransmitter from "../components/images/product/pressure/High_Accuracy_Pressure_Transmitter.png"
@@ -733,7 +734,7 @@ const products = [
     subName: "TS Series Surface and Cable Sensors",
     type: "Temperature Measurement",
     price: 2499,
-    image: float1,
+    image: BoltonScrewinTemperatureSensorsImg,
     description: "Compact bolt-on and screw-in Pt100 temperature cable sensors engineered for accurate surface temperature monitoring on machine housings, motor bodies, bearings, and pipes in confined spaces, connecting seamlessly to external evaluation units and PLCs.",
     features: [
       "Precise Class A Pt100 measuring element (DIN EN 60751) ensuring high measurement reliability",
