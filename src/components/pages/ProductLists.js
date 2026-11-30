@@ -288,8 +288,8 @@ const CATEGORY_SHOWCASE = [
         name: "Temperature Measurement",
         slug: "temperature measurement",
         image: tempImg,
-        count: "5 Models",
-        subtitle: "Transmitters, display sensors, infrared sensors & bolt-on/screw-in surface probes.",
+        count: "6 Models",
+        subtitle: "Transmitters, display sensors, infrared sensors & clamp-on surface probes.",
       },
       {
         name: "Vibration Monitoring",

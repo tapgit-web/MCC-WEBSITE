@@ -106,7 +106,7 @@ const MEGA_NAV_CATEGORIES = [
     id: "temperature",
     label: "Temperature Measurement",
     slug: "temperature measurement",
-    badge: "5 Models",
+    badge: "6 Models",
     sections: [
       {
         title: "Temperature Sensors & Transmitters",
@@ -116,6 +116,7 @@ const MEGA_NAV_CATEGORIES = [
           { name: "Compact Temperature Transmitter", path: "/product/49" },
           { name: "Infrared Temperature Sensor With Display", path: "/product/51" },
           { name: "Bolt-on and Screw-in Temperature Sensors", path: "/product/53" },
+          { name: "Surface Temperature Probes", path: "/product/54" },
         ],
       },
     ],
