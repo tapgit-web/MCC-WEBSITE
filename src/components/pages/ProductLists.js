@@ -314,15 +314,15 @@ const CATEGORY_SHOWCASE = [
         name: "Butterfly Valves",
         slug: "butterfly valve",
         image: bfvImg,
-        count: "4 Models",
-        subtitle: "Wafer, lug, double flange, and PTFE/FEP lined butterfly valves.",
+        count: "5 Models",
+        subtitle: "Wafer, lug, double flange, PFA/FEP lined, and spherical disc valves.",
       },
       {
         name: "All Control & ON/OFF Valves",
         slug: "valve",
         image: valveImg,
-        count: "11 Models",
-        subtitle: "Comprehensive range of industrial quarter-turn and control valves.",
+        count: "12 Models",
+        subtitle: "Comprehensive range of industrial quarter-turn, rotary, and specialty control valves.",
       },
       {
         name: "PLC & DCS Solutions",
@@ -513,7 +513,10 @@ function ProductLists() {
       ) {
         matchesCat =
           productType === "valve" &&
-          (productTypeName.includes("butterfly") || (p.name || "").toLowerCase().includes("butterfly"));
+          (productTypeName.includes("butterfly") ||
+            (p.name || "").toLowerCase().includes("butterfly") ||
+            productTypeName.includes("specialty") ||
+            (p.name || "").toLowerCase().includes("spherical"));
       } else {
         matchesCat =
           productType === selectedCategory ||

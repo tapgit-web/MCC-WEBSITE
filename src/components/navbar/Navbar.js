@@ -149,27 +149,28 @@ const MEGA_NAV_CATEGORIES = [
     id: "valves",
     label: "Control & ON/OFF Valves",
     slug: "valve",
-    badge: "11 Models",
+    badge: "12 Models",
     sections: [
       {
         title: "Ball Valves (7 Models)",
         items: [
           { name: "2 Pcs Ball Valve", path: "/product/50" },
           { name: "3 Pcs Ball Valve", path: "/product/52" },
-          { name: "3 / 4 Way Ball Valve", path: "/product/53" },
-          { name: "Wafer Type Ball Valve", path: "/product/54" },
+          { name: "3 / 4 Way Ball Valve", path: "/product/62" },
+          { name: "Wafer Type Ball Valve", path: "/product/63" },
           { name: "FEP / PFA Lined Ball Valve", path: "/product/55" },
           { name: "UPVC Ball Valve", path: "/product/56" },
           { name: "PP Ball Valve", path: "/product/57" },
         ],
       },
       {
-        title: "Butterfly Valves (4 Models)",
+        title: "Butterfly & Specialty Valves (5 Models)",
         items: [
           { name: "Rubber Lined Butterfly Valve", path: "/product/58" },
           { name: "Double Flanged Butterfly Valve", path: "/product/59" },
           { name: "Lug Type Butterfly Valve", path: "/product/60" },
           { name: "FEP / PFA Lined Butterfly Valve", path: "/product/61" },
+          { name: "Spherical Disc Valve", path: "/product/64" },
         ],
       },
     ],
