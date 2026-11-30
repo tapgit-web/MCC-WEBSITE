@@ -44,6 +44,7 @@ import TemperatureSensorDisplay from "../components/images/product/temperature/t
 import CompactTemperatureTransmitterImg from "../components/images/product/temperature/compact_temperature_transmitter.jpg"
 import InfraredTemperatureSensorImg from "../components/images/product/temperature/infrared_temperature_sensor.jpg"
 import BoltonScrewinTemperatureSensorsImg from "../components/images/product/temperature/bolton_screwin_temperature_sensors.jpg"
+import SurfaceTemperatureProbesImg from "../components/images/product/temperature/surface_temperature_probes.png"
 //pressure
 import CompactPressureTransmitter from "../components/images/product/pressure/Compact_Pressure_Transmitter.png"
 import HighAccuracyPressureTransmitter from "../components/images/product/pressure/High_Accuracy_Pressure_Transmitter.png"
@@ -765,7 +766,7 @@ const products = [
     subName: "TSM Series Clamp-on Surface Probes",
     type: "Temperature Measurement",
     price: 2699,
-    image: float1,
+    image: SurfaceTemperatureProbesImg,
     description: "Non-invasive surface-mount clamp-on temperature probes engineered for fast, highly accurate pipe wall and curved surface temperature measurement without welding, drilling, or interrupting running media in industrial and hygienic pipelines.",
     features: [
       "Non-invasive clamp-on design eliminates welding, drilling, media contact, and process downtime",
