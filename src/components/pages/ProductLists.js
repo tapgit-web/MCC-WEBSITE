@@ -288,8 +288,8 @@ const CATEGORY_SHOWCASE = [
         name: "Temperature Measurement",
         slug: "temperature measurement",
         image: tempImg,
-        count: "4 Models",
-        subtitle: "Head mount transmitters, compact display sensors & non-contact infrared sensors.",
+        count: "5 Models",
+        subtitle: "Head mount transmitters, evaluation units, display sensors & infrared sensors.",
       },
       {
         name: "Vibration Monitoring",

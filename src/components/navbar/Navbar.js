@@ -106,7 +106,7 @@ const MEGA_NAV_CATEGORIES = [
     id: "temperature",
     label: "Temperature Measurement",
     slug: "temperature measurement",
-    badge: "4 Models",
+    badge: "5 Models",
     sections: [
       {
         title: "Temperature Sensors & Transmitters",
@@ -115,6 +115,7 @@ const MEGA_NAV_CATEGORIES = [
           { name: "Temperature Sensor With Display", path: "/product/44" },
           { name: "Compact Temperature Transmitter", path: "/product/49" },
           { name: "Infrared Temperature Sensor With Display", path: "/product/51" },
+          { name: "Temperature Evaluation Unit With Display", path: "/product/53" },
         ],
       },
     ],
