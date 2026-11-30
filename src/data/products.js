@@ -41,6 +41,7 @@ import feppfaLineedButterfly from "../components/images/product/valve/feppfaLine
 import float1 from "../components/images/product/temperature/float.png"
 import Head1 from "../components/images/product/temperature/head.png"
 import TemperatureSensorDisplay from "../components/images/product/temperature/temperature_measurement.png"
+import CompactTemperatureTransmitterImg from "../components/images/product/temperature/compact_temperature_transmitter.jpg"
 //pressure
 import CompactPressureTransmitter from "../components/images/product/pressure/Compact_Pressure_Transmitter.png"
 import HighAccuracyPressureTransmitter from "../components/images/product/pressure/High_Accuracy_Pressure_Transmitter.png"
@@ -661,7 +662,7 @@ const products = [
     subName: "TA Series Compact Transmitter",
     type: "Temperature Measurement",
     price: 3199,
-    image: float1,
+    image: CompactTemperatureTransmitterImg,
     description: "Compact stainless steel temperature transmitter engineered for industrial applications, featuring high precision Pt1000 sensor element, quick thermal response time, scalable 4...20 mA analogue output, IO-Link communication, and high pressure rating up to 400 bar.",
     features: [
       "Extremely compact, fully welded stainless steel housing designed for tight industrial machinery",
