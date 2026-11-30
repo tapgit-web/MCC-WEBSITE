@@ -24,7 +24,7 @@ import ThermalMassInsertion from "../images/product/flow/ThermalMass_Insertion.j
 import FuelGasThermalMass from "../images/product/flow/FuelGas_ThermalMass_ATEX.png";
 import levelImg from "../images/product/level/RadarLevel.jpeg";
 import pressureImg from "../images/product/pressure/Compact_Pressure_Transmitter.png";
-import tempImg from "../images/product/temperature/head.png";
+import tempImg from "../images/product/temperature/temperature_measurement.png";
 import vibrationImg from "../images/product/vibration/sensors.png";
 import ballValveImg from "../images/product/valve/2pcsballvalve.png";
 import bfvImg from "../images/product/valve/LineedButterfly.png";

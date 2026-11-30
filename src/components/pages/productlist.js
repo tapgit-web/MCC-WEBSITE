@@ -7,7 +7,7 @@ import { StaggerGrid, StaggerItem } from "../animation/MotionPrimitives";
 import flowImg from "../images/product/flow/ELECTROMAGNETICFLOWMETER.jpg";
 import levelImg from "../images/product/level/RadarLevel.jpeg";
 import pressureImg from "../images/product/pressure/dpt.png";
-import tempImg from "../images/product/temperature/head.png";
+import tempImg from "../images/product/temperature/temperature_measurement.png";
 import vibrationImg from "../images/product/vibration/sensors.png";
 import valveImg from "../images/product/valve/2pcsballvalve.png";
 import plcImg from "../images/product/plc_dcs_real.jpg";

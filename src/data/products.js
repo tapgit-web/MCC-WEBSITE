@@ -40,6 +40,7 @@ import feppfaLineedButterfly from "../components/images/product/valve/feppfaLine
 // Temperature
 import float1 from "../components/images/product/temperature/float.png"
 import Head1 from "../components/images/product/temperature/head.png"
+import TemperatureSensorDisplay from "../components/images/product/temperature/temperature_measurement.png"
 //pressure
 import CompactPressureTransmitter from "../components/images/product/pressure/Compact_Pressure_Transmitter.png"
 import HighAccuracyPressureTransmitter from "../components/images/product/pressure/High_Accuracy_Pressure_Transmitter.png"
@@ -626,7 +627,7 @@ const products = [
     subName: "TN Series Compact Temperature Sensor",
     type: "Temperature Measurement",
     price: 3499,
-    image: float1,
+    image: TemperatureSensorDisplay,
     description: "Compact electronic temperature sensor with integrated 4-digit alphanumeric display, featuring intuitive 3-pushbutton menu guidance, switching outputs, scalable analogue output (4...20 mA / 0...10 V), and IO-Link communication for liquids and gases.",
     features: [
       "Integrated 4-digit alphanumeric display with red/green color alternating indicator",
