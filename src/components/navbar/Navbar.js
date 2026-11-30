@@ -115,7 +115,7 @@ const MEGA_NAV_CATEGORIES = [
           { name: "Temperature Sensor With Display", path: "/product/44" },
           { name: "Compact Temperature Transmitter", path: "/product/49" },
           { name: "Infrared Temperature Sensor With Display", path: "/product/51" },
-          { name: "Temperature Evaluation Unit With Display", path: "/product/53" },
+          { name: "Bolt-on and Screw-in Temperature Sensors", path: "/product/53" },
         ],
       },
     ],

@@ -289,7 +289,7 @@ const CATEGORY_SHOWCASE = [
         slug: "temperature measurement",
         image: tempImg,
         count: "5 Models",
-        subtitle: "Head mount transmitters, evaluation units, display sensors & infrared sensors.",
+        subtitle: "Transmitters, display sensors, infrared sensors & bolt-on/screw-in surface probes.",
       },
       {
         name: "Vibration Monitoring",
