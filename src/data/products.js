@@ -42,6 +42,7 @@ import float1 from "../components/images/product/temperature/float.png"
 import Head1 from "../components/images/product/temperature/head.png"
 import TemperatureSensorDisplay from "../components/images/product/temperature/temperature_measurement.png"
 import CompactTemperatureTransmitterImg from "../components/images/product/temperature/compact_temperature_transmitter.jpg"
+import InfraredTemperatureSensorImg from "../components/images/product/temperature/infrared_temperature_sensor.jpg"
 //pressure
 import CompactPressureTransmitter from "../components/images/product/pressure/Compact_Pressure_Transmitter.png"
 import HighAccuracyPressureTransmitter from "../components/images/product/pressure/High_Accuracy_Pressure_Transmitter.png"
@@ -697,7 +698,7 @@ const products = [
     subName: "TW Series Non-Contact Infrared Sensor",
     type: "Temperature Measurement",
     price: 3899,
-    image: float1,
+    image: InfraredTemperatureSensorImg,
     description: "Industrial non-contact infrared temperature sensor with integrated 4-digit 7-segment display and pilot LED, precision optical lens, configurable switching output, analogue 4...20 mA output, and IO-Link communication, engineered for precise non-contact temperature measurement of hot and moving objects from -30 °C up to 2500 °C.",
     features: [
       "Precise non-contact infrared temperature measurement for hot, moving, or inaccessible objects",
