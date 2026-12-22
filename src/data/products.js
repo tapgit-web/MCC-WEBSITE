@@ -38,6 +38,7 @@ import LineedDoubleflangeButterfly from "../components/images/product/valve/Line
 import LinedlugtypeButterfly from "../components/images/product/valve/Linedlug typeButterfly.png"
 import feppfaLineedButterfly from "../components/images/product/valve/feppfaLineedButterfly.png"
 import SphericalDiscValveImg from "../components/images/product/valve/spherical_disc_valve.jpg"
+import GlobeControlValveImg from "../components/images/product/valve/globe_control_valve.png"
 // Temperature
 import float1 from "../components/images/product/temperature/float.png"
 import Head1 from "../components/images/product/temperature/head.png"
@@ -1274,6 +1275,15 @@ const products = [
       { property: "High Operating Temp", values: ["Upto 210°C (Max. 300°C on Request)"] },
       { property: "Special Features", values: ["Full Port mass flow, light & smooth, self-cleaning wiping disc, gland pressing plate"] },
     ],
+  },
+  {
+    id: 65,
+    name: "Globe Type Control Valve",
+    subName: "Pneumatic Diaphragm Actuator Operated Globe Control Valve",
+    type: "Valve",
+    typeName: "Globe Type Control Valve",
+    price: 4500,
+    image: GlobeControlValveImg,
   },
 
   {

@@ -149,7 +149,7 @@ const MEGA_NAV_CATEGORIES = [
     id: "valves",
     label: "Control & ON/OFF Valves",
     slug: "valve",
-    badge: "12 Models",
+    badge: "13 Models",
     sections: [
       {
         title: "Ball Valves (7 Models)",
@@ -171,6 +171,12 @@ const MEGA_NAV_CATEGORIES = [
           { name: "Lug Type Butterfly Valve", path: "/product/60" },
           { name: "FEP / PFA Lined Butterfly Valve", path: "/product/61" },
           { name: "Spherical Disc Valve", path: "/product/64" },
+        ],
+      },
+      {
+        title: "Globe Type Control Valves (1 Model)",
+        items: [
+          { name: "Globe Type Control Valve", path: "/product/65" },
         ],
       },
     ],
