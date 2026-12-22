@@ -28,6 +28,7 @@ export const Home = () => {
           aria-hidden="true"
           className="cira-hero__bg"
           fetchPriority="high"
+          decoding="async"
         />
         <div className="cira-hero__scrim" aria-hidden="true" />
 

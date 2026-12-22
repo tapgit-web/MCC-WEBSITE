@@ -126,7 +126,8 @@ const IndustrySolutions = () => {
                   src={item.src}
                   alt={item.title}
                   className="cira-industry-panel__img"
-                  loading={index === 0 ? "eager" : "lazy"}
+                  loading="lazy"
+                  decoding="async"
                 />
                 <div className="cira-industry-panel__scrim" aria-hidden="true" />
                 <div className="cira-industry-panel__content">

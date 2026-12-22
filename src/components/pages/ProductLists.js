@@ -728,6 +728,7 @@ function ProductLists() {
                           alt={cat.name}
                           className="cira-cat-tile__img"
                           loading="lazy"
+                          decoding="async"
                         />
                         <span className="cira-cat-tile__badge">{cat.count}</span>
                       </div>
@@ -884,6 +885,7 @@ function ProductLists() {
                                 alt={item.name}
                                 className="cira-product-card__img"
                                 loading="lazy"
+                                decoding="async"
                               />
                               {item.tag && <span className="cira-product-card__badge">{item.tag}</span>}
                             </div>
@@ -960,6 +962,7 @@ function ProductLists() {
                               alt={item.name}
                               className="cira-product-card__img"
                               loading="lazy"
+                              decoding="async"
                             />
                             <span className="cira-product-card__badge">
                               {item.typeName || item.type}
@@ -989,6 +992,7 @@ function ProductLists() {
                             alt={item.name}
                             className="cira-product-card__img"
                             loading="lazy"
+                            decoding="async"
                           />
                           <span className="cira-product-card__badge">
                             {item.typeName || item.type}

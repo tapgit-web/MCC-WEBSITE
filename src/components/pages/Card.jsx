@@ -18,7 +18,7 @@ function Card({ title, iconSrc, theme, type, countLabel, subtitle, isFeatured = 
       onClick={handleClick}
     >
       <div className="cira-cat-card__media">
-        <img src={iconSrc} alt={title} className="cira-cat-card__photo" loading="lazy" />
+        <img src={iconSrc} alt={title} className="cira-cat-card__photo" loading="lazy" decoding="async" />
         <span className="cira-cat-card__count">{countLabel}</span>
       </div>
 
