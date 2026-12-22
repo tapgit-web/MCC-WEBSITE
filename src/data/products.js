@@ -1284,6 +1284,21 @@ const products = [
     typeName: "Globe Type Control Valve",
     price: 4500,
     image: GlobeControlValveImg,
+    specifications: [
+      { no: 1, description: "Valve Sizes and Ratings", material: "DN15 thru DN750 NB / 1/2\" thru NB30\" (ANSI 150#, 300# and 600#, Equivalent in BS and DIN); DN15 thru DN100 NB / 1/2\" thru NB4\" (ANSI 900#, 1500# and 2500#)" },
+      { no: 2, description: "End Connections", material: "Flanged End (RF, RTJ and TG) - All sizes; Butt Weld End - All sizes; Socket Weld End up to size 2\"; Screwed End up to size 2\"" },
+      { no: 3, description: "Valve Body MOC", material: "Carbon Steel ASTM A216 Gr. WCB, Alloy Carbon Steel ASTM A217 Gr. WC1, WC6, WC9, C5, C12, A352 LCB, LCC, LC3, Stainless Steel ASTM A351 Gr. CF8, CF8M, CF3, CF3M, CF8C, Alloy Steel Hast 'C', Alloy 20, Nickel, Titanium, Monel, etc. All other Materials available on request." },
+      { no: 4, description: "Trim MOC", material: "Stainless Steel ASTM A479 Type SS316, SS304, SS316L, SS304L, SS904L, Alloy Steel Hast 'C', Alloy 20, Nickel, Titanium, Monel, etc. All other Materials available on request." },
+      { no: 5, description: "Gland Packing", material: "V-Teflon -150°C to +200°C; Graphite -150°C to +600°C" },
+      { no: 6, description: "Body Gaskets", material: "Compressed Non Asbestos Fibre (NAF); SS Spiral wound with PTFE / Graphite Fillers and as per requirements." },
+      { no: 7, description: "Flow Characteristics", material: "Standard Trim - Linear, Equal Percentage, On-off; Modified Equal Percentage available on request" },
+      { no: 8, description: "Rangeability", material: "30:1 Standard (50:1 or higher available on request)" },
+      { no: 9, description: "Cv Values", material: "Refer Tables 2A, 2B, 2C and 2D" },
+      { no: 10, description: "Leakage Rates", material: "As per ANSI / FCI 70-2, Class VI (With Soft Facing) Tight Shutoff; Class III and IV (With Metal to Metal Seating); (Class V - With Metal to Metal Stellite Faced Trims available on request)" },
+      { no: 11, description: "Bonnets", material: "Standard, Extended Plain, Extended Finned, Bellows Bonnet, Cryogenic" },
+      { no: 12, description: "Manual Overrides", material: "Top mounted version up to size 4\"; Side mounted version recommended above size 4\"" },
+      { no: 13, description: "Accessories", material: "Pneumatic Valve Positioner, Electro Pneumatic (E/P) Valve Positioner, Air Filter Regulator, Air Lock Relay, Air Volume Booster, Limit Switch, Proximity Switch, Solenoid Valve, Position Transmitter, Quick Exhaust Valve, Volume Tank, etc." },
+    ],
   },
 
   {
