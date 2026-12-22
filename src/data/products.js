@@ -1284,6 +1284,7 @@ const products = [
     typeName: "Globe Type Control Valve",
     price: 4500,
     image: GlobeControlValveImg,
+    description: "Globe Type Control Valve is part of Madras Control Component's Control Valve portfolio, engineered for industrial process accuracy, durability, and seamless plant integration.",
     specifications: [
       { no: 1, description: "Valve Sizes and Ratings", material: "DN15 thru DN750 NB / 1/2\" thru NB30\" (ANSI 150#, 300# and 600#, Equivalent in BS and DIN); DN15 thru DN100 NB / 1/2\" thru NB4\" (ANSI 900#, 1500# and 2500#)" },
       { no: 2, description: "End Connections", material: "Flanged End (RF, RTJ and TG) - All sizes; Butt Weld End - All sizes; Socket Weld End up to size 2\"; Screwed End up to size 2\"" },

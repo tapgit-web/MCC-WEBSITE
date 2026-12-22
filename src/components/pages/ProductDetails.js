@@ -94,7 +94,7 @@ function ProductDetails() {
               <h3 className="cira-details-model-subtitle">{product.name}</h3>
               <p className="cira-details-desc">
                 {product.description ||
-                  `${product.name} is part of Madras Control Components' ${categoryLabel} portfolio, engineered for industrial process accuracy, durability, and seamless plant integration.`}
+                  `${product.name} is part of Madras Control Component's ${categoryLabel} portfolio, engineered for industrial process accuracy, durability, and seamless plant integration.`}
               </p>
 
               <dl className="cira-details-meta-grid">
