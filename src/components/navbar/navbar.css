@@ -6,8 +6,7 @@
   position: sticky;
   inset-block-start: 0;
   z-index: 1000;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.98);
   border-bottom: 1px solid var(--cira-border);
   transition: box-shadow 0.2s ease, background-color 0.2s ease;
 }

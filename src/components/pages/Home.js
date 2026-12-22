@@ -7,12 +7,11 @@ import IndustrySolutions from "./IndustrySolutions";
 import { Services } from "./Services";
 import AnimatedSection from "../animation/AnimatedSection";
 import { HeroStagger, HeroItem } from "../animation/MotionPrimitives";
-import products from "../../data/products";
 import heroBg from "../images/hero_bg.jpg";
 
 const STATS = [
   { value: "2016", label: "Established Heritage" },
-  { value: `${products.length}+`, label: "Industrial Instruments" },
+  { value: "50+", label: "Industrial Instruments" },
   { value: "8+", label: "Process Verticals" },
   { value: "10+ Yrs", label: "Leadership Experience" },
 ];
