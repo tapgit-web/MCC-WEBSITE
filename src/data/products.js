@@ -903,7 +903,7 @@ const products = [
       { no: 4, description: "Ball Seat", material: "PTFE / GFT / CFT" },
       { no: 5, description: "Body Seat", material: "PTFE / GFT / CFT" },
       { no: 6, description: "Stem Pin", material: "S.S. 304 / 316" },
-      { no: 7, description: "Stem Seat", material: "PTFE / GFT / CFT" },
+      { no: 7, description: "Stem Seal", material: "PTFE / GFT / CFT" },
       { no: 8, description: "Gland Bush", material: "S.S. 304 / 316" },
       { no: 9, description: "Gland", material: "CF8 / CF8M" },
       { no: 10, description: "Hex Bolt & Spring Washer", material: "S.S. 304" },
