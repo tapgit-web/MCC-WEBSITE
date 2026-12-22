@@ -8,7 +8,7 @@ import flowImg from "../images/product/flow/ELECTROMAGNETICFLOWMETER.jpg";
 import levelImg from "../images/product/level/RadarLevel.jpeg";
 import pressureImg from "../images/product/pressure/dpt.png";
 import tempImg from "../images/product/temperature/temperature_measurement.png";
-import vibrationImg from "../images/product/vibration/sensors.png";
+import vibrationImg from "../images/product/condition-monitoring/vse100.jpg";
 import valveImg from "../images/product/valve/2pcsballvalve.png";
 import plcImg from "../images/product/plc_dcs_real.jpg";
 
@@ -54,11 +54,11 @@ const CARD_DATA = [
     subtitle: "RTDs, thermocouples, head-mounted transmitters & high-accuracy field sensors.",
   },
   {
-    title: "Vibration Monitoring",
+    title: "Condition Monitoring",
     iconSrc: vibrationImg,
     theme: "red",
-    type: "vibration monitoring",
-    subtitle: "Accelerometers, vibration sensors, transmitters & condition monitoring systems.",
+    type: "condition monitoring",
+    subtitle: "Diagnostic electronics, accelerometers, vibration sensors & transmitters.",
   },
   {
     title: "PLC & DCS Solutions",

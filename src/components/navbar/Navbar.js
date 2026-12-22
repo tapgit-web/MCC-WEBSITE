@@ -122,25 +122,33 @@ const MEGA_NAV_CATEGORIES = [
     ],
   },
   {
-    id: "vibration",
-    label: "Vibration Monitoring",
-    slug: "vibration monitoring",
-    badge: "6 Models",
+    id: "condition",
+    label: "Condition Monitoring",
+    slug: "condition monitoring",
+    badge: "9 Models",
     sections: [
       {
-        title: "Sensors & Velocity Transmitters",
+        title: "Diagnostic Electronics (3 Models)",
         items: [
-          { name: "Vibration Sensors", path: "/product/120" },
-          { name: "Vibration Velocity - IRD301", path: "/product/121" },
-          { name: "Vibration Velocity and Displacement - IRD306", path: "/product/124" },
+          { name: "Diagnostic Electronics - VSE100", path: "/product/120" },
+          { name: "Diagnostic Electronics (PROFINET) - VSE150", path: "/product/121" },
+          { name: "Field-Mount Diagnostic Electronics - VSE950", path: "/product/122" },
         ],
       },
       {
-        title: "Displacement & Condition Monitoring",
+        title: "Accelerometers (3 Models)",
         items: [
-          { name: "Vibration Vibvelocity & Displacement - IRD306DP", path: "/product/122" },
-          { name: "Vibration Amplitude Bearing Condition - IRD811D", path: "/product/123" },
-          { name: "Vibration Amplitude and Bearing Condition - IRD811", path: "/product/125" },
+          { name: "Accelerometer - VSA001", path: "/product/123" },
+          { name: "Accelerometer (Integrated Cable) - VSA002", path: "/product/124" },
+          { name: "High-Range Accelerometer - VSA201", path: "/product/125" },
+        ],
+      },
+      {
+        title: "Vibration Sensors & Transmitters (3 Models)",
+        items: [
+          { name: "Vibration Transmitter - VTV122", path: "/product/126" },
+          { name: "Vibration Monitor - VKV021", path: "/product/127" },
+          { name: "IO-Link Vibration Sensor - VVB001", path: "/product/128" },
         ],
       },
     ],

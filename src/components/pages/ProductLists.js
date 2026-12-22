@@ -25,7 +25,7 @@ import FuelGasThermalMass from "../images/product/flow/FuelGas_ThermalMass_ATEX.
 import levelImg from "../images/product/level/RadarLevel.jpeg";
 import pressureImg from "../images/product/pressure/Compact_Pressure_Transmitter.png";
 import tempImg from "../images/product/temperature/temperature_measurement.png";
-import vibrationImg from "../images/product/vibration/sensors.png";
+import vibrationImg from "../images/product/condition-monitoring/vse100.jpg";
 import ballValveImg from "../images/product/valve/2pcsballvalve.png";
 import bfvImg from "../images/product/valve/LineedButterfly.png";
 import valveImg from "../images/product/valve/3pcsballvalve.png";
@@ -292,11 +292,11 @@ const CATEGORY_SHOWCASE = [
         subtitle: "Transmitters, display sensors, infrared sensors & clamp-on surface probes.",
       },
       {
-        name: "Vibration Monitoring",
-        slug: "vibration monitoring",
+        name: "Condition Monitoring",
+        slug: "condition monitoring",
         image: vibrationImg,
-        count: "6 Models",
-        subtitle: "Accelerometers, velocity sensors, displacement & bearing condition monitors.",
+        count: "9 Models",
+        subtitle: "Diagnostic electronics, accelerometers, vibration sensors and transmitters.",
       },
     ],
   },
@@ -340,7 +340,7 @@ const INSTRUMENTATION_CATEGORIES = [
   { label: "Level Measurement", slug: "level measurement" },
   { label: "Pressure Measurement", slug: "pressure measurement" },
   { label: "Temperature Measurement", slug: "temperature measurement" },
-  { label: "Vibration Monitoring", slug: "vibration monitoring" },
+  { label: "Condition Monitoring", slug: "condition monitoring" },
 ];
 
 const VALVE_AUTOMATION_CATEGORIES = [
@@ -358,7 +358,8 @@ const CATEGORY_META = {
   "level meter": { title: "Level Measurement", group: "Process Instrumentation" },
   "pressure measurement": { title: "Pressure Measurement", group: "Process Instrumentation" },
   "temperature measurement": { title: "Temperature Measurement", group: "Process Instrumentation" },
-  "vibration monitoring": { title: "Vibration Monitoring", group: "Process Instrumentation" },
+  "condition monitoring": { title: "Condition Monitoring", group: "Process Instrumentation" },
+  "vibration monitoring": { title: "Condition Monitoring", group: "Process Instrumentation" },
   "ball valve": { title: "Ball Valves", group: "Control Valves & Automation" },
   "ball valves": { title: "Ball Valves", group: "Control Valves & Automation" },
   "butterfly valve": { title: "Butterfly Valves", group: "Control Valves & Automation" },
@@ -424,8 +425,10 @@ function ProductLists() {
       return true;
     }
     if (
-      slug === "vibration monitoring" &&
-      (selectedCategory === "vibration monitoring" || selectedCategory === "vibration")
+      slug === "condition monitoring" &&
+      (selectedCategory === "condition monitoring" ||
+        selectedCategory === "vibration monitoring" ||
+        selectedCategory === "vibration")
     ) {
       return true;
     }
@@ -490,10 +493,11 @@ function ProductLists() {
       ) {
         matchesCat = productType === "temperature measurement";
       } else if (
+        selectedCategory === "condition monitoring" ||
         selectedCategory === "vibration monitoring" ||
         selectedCategory === "vibration"
       ) {
-        matchesCat = productType === "vibration monitoring";
+        matchesCat = productType === "condition monitoring";
       } else if (
         selectedCategory === "valve" ||
         selectedCategory === "valves" ||
