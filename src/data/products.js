@@ -819,7 +819,7 @@ const products = [
       { no: 6, description: "Body Seal", material: "Grafoil / PTFE" },
       { no: 7, description: "Stem Seal", material: "PTFE / CFT / GFT" },
       { no: 8, description: "Fitting Nut & Spring Washer", material: "H.T. / SS 202" },
-      { no: 9, description: "Pneumatic Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 9, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Design And Manufacturing", values: ["ASME B 16.34"] },
@@ -861,7 +861,7 @@ const products = [
       { no: 7, description: "Gland Bush", material: "SS 304" },
       { no: 8, description: "Stem Seal", material: "PTFE / CFT / GFT" },
       { no: 9, description: "Stud & Socket Nut", material: "MS / SS" },
-      { no: 10, description: "Pneumatic Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 10, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Design And Manufacturing", values: ["ASME B 16.34"] },
@@ -905,7 +905,7 @@ const products = [
       { no: 9, description: "Hex Bolt & Spring Washer", material: "SS 304" },
       { no: 10, description: "Bracket & Hex Bolts", material: "SS 304" },
       { no: 11, description: "Gland Hex Bolt", material: "SS 304" },
-      { no: 12, description: "Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 12, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Design And Manufacturing", values: ["ASME B16.34 / API 6D / BS EN ISO 17292"] },
@@ -947,7 +947,7 @@ const products = [
       { no: 7, description: "Stem Seal", material: "AISI 304" },
       { no: 8, description: "Gland Fitting Bolt", material: "SS" },
       { no: 9, description: "Allen Bolt & Brackets", material: "SS" },
-      { no: 10, description: "Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 10, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Design And Manufacturing", values: ["IS / ISO 17292"] },
@@ -988,7 +988,7 @@ const products = [
       { no: 7, description: "Shaft Bush", material: "PTFE / GFT / CFT" },
       { no: 8, description: "Packing Washer", material: "Spring Steel" },
       { no: 9, description: "Hardware (Bolts/Nuts)", material: "Stainless Steel" },
-      { no: 10, description: "Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 10, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Design And Manufacturing", values: ["BS EN ISO 17292 : 2004 (BS 5351)"] },
@@ -1028,7 +1028,7 @@ const products = [
       { no: 7, description: "Body Connector & Nut", material: "UPVC" },
       { no: 8, description: "Stem O-Ring", material: "NBR" },
       { no: 9, description: "Bracket", material: "UPVC" },
-      { no: 10, description: "Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 10, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Material Construction", values: ["100% Virgin UPVC (UV Protected)"] },
@@ -1068,7 +1068,7 @@ const products = [
       { no: 8, description: "Stem O-Ring", material: "NBR" },
       { no: 9, description: "Clamp", material: "M.S. 304" },
       { no: 10, description: "Bolt & Washer", material: "SS 304" },
-      { no: 11, description: "Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 11, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Material Construction", values: ["Polypropylene (PP) / PVDF on Request"] },
@@ -1103,7 +1103,7 @@ const products = [
       { no: 3, description: "Moulded Seat", material: "Nitrile / EPDM / Viton / Silicon" },
       { no: 4, description: "Shaft", material: "AISI 410 / AISI 304 / AISI 316" },
       { no: 5, description: "Bottom Pin", material: "AISI 410 / AISI 304 / AISI 316" },
-      { no: 6, description: "Pneumatic Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 6, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Valve Type", values: ["Centric Disc Butterfly Valve with single Piece Rubber Lined Body"] },
@@ -1142,7 +1142,7 @@ const products = [
       { no: 3, description: "Moulded Seat", material: "Nitrile / EPDM / Viton / Silicon" },
       { no: 4, description: "Shaft", material: "AISI 410 / AISI 304 / AISI 316" },
       { no: 5, description: "Bottom Pin", material: "AISI 410 / AISI 304 / AISI 316" },
-      { no: 6, description: "Pneumatic Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 6, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Valve Type", values: ["Centric Disc Butterfly Valve with single Piece Rubber Lined Body"] },
@@ -1180,7 +1180,7 @@ const products = [
       { no: 3, description: "Moulded Seat", material: "Nitrile / EPDM / Viton / Silicon" },
       { no: 4, description: "Shaft", material: "AISI 410 / AISI 304 / AISI 316" },
       { no: 5, description: "Bottom Pin", material: "AISI 410 / AISI 304 / AISI 316" },
-      { no: 6, description: "Pneumatic Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 6, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Valve Type", values: ["Centric Disc Butterfly Valve with single Piece Rubber Lined Body"] },
@@ -1220,7 +1220,7 @@ const products = [
       { no: 5, description: "Bush", material: "PTFE (Teflon) / Metal Bush" },
       { no: 6, description: "Thrust Bush", material: "SS 304" },
       { no: 7, description: "Washer", material: "Spring Steel" },
-      { no: 8, description: "Actuator", material: "Standard ISO 5211 Rotary" },
+      { no: 8, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Valve Type", values: ["Centric disc butterfly valve with FEP/PFA lined body"] },
@@ -1261,7 +1261,7 @@ const products = [
       { no: 7, description: "Disc Pin", material: "SS" },
       { no: 8, description: "Shaft Bush", material: "SS 304 / SS 316" },
       { no: 9, description: "Stem Plate", material: "M.S. / SS 304 / SS 316" },
-      { no: 10, description: "Actuator", material: "Standard ISO 5211 Pneumatic Rotary" },
+      { no: 10, description: "Actuator", material: "Standard ISO 5211 Rotary, Pneumatic / Electric" },
     ],
     applicationTable: [
       { property: "Application", values: ["Hygienic powder and slurries (pharma), chemical & dyeing fluids, brines, steam, vacuum"] },
