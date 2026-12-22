@@ -37,7 +37,7 @@ import LineedButterfly from "../components/images/product/valve/LineedButterfly.
 import LineedDoubleflangeButterfly from "../components/images/product/valve/LineedDoubleflangeButterfly.png"
 import LinedlugtypeButterfly from "../components/images/product/valve/Linedlug typeButterfly.png"
 import feppfaLineedButterfly from "../components/images/product/valve/feppfaLineedButterfly.png"
-import SphericalDiscValveImg from "../components/images/product/valve/double_disc_bfv.jpg"
+import SphericalDiscValveImg from "../components/images/product/valve/spherical_disc_valve.jpg"
 // Temperature
 import float1 from "../components/images/product/temperature/float.png"
 import Head1 from "../components/images/product/temperature/head.png"
