@@ -859,7 +859,7 @@ const products = [
       { no: 5, description: "Stem", material: "AISI 410 / SS 304 / SS 316" },
       { no: 6, description: "Gland Bush", material: "SS 304" },
       { no: 7, description: "Stem Seal", material: "PTFE / CFT / GFT" },
-      { no: 8, description: "Stud & Socket Nut", material: "M.S / SS" },
+      { no: 8, description: "Stud & Socket Nut", material: "MS / SS" },
       { no: 9, description: "Pneumatic Actuator", material: "Standard ISO 5211 Rotary" },
     ],
     applicationTable: [
