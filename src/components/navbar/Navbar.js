@@ -130,19 +130,19 @@ const MEGA_NAV_CATEGORIES = [
       {
         title: "Diagnostic Electronics",
         items: [
-          { name: "Diagnostic Electronics - VSE100", path: "/product/120" },
+          { name: "Diagnostic Electronics", path: "/product/120" },
         ],
       },
       {
         title: "Accelerometers",
         items: [
-          { name: "Accelerometer - VSA001", path: "/product/121" },
+          { name: "Accelerometer", path: "/product/121" },
         ],
       },
       {
         title: "Vibration Sensors & Transmitters",
         items: [
-          { name: "Vibration Transmitter - VTV122", path: "/product/122" },
+          { name: "Vibration Transmitter", path: "/product/122" },
         ],
       },
     ],

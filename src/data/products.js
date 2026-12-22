@@ -1302,7 +1302,7 @@ const products = [
   // Condition Monitoring
   {
     id: 120,
-    name: "Diagnostic Electronics - VSE100",
+    name: "Diagnostic Electronics",
     subName: "4-Channel DIN-Rail Condition Monitoring & Vibration Diagnostic Unit",
     type: "condition monitoring",
     typeName: "Diagnostic Electronics",
@@ -1326,7 +1326,7 @@ const products = [
   },
   {
     id: 121,
-    name: "Accelerometer - VSA001",
+    name: "Accelerometer",
     subName: "Industrial MEMS Capacitive Accelerometer (±25 g)",
     type: "condition monitoring",
     typeName: "Accelerometers",
@@ -1350,7 +1350,7 @@ const products = [
   },
   {
     id: 122,
-    name: "Vibration Transmitter - VTV122",
+    name: "Vibration Transmitter",
     subName: "2-Wire 4–20 mA RMS Vibration Velocity Transmitter (ISO 10816)",
     type: "condition monitoring",
     typeName: "Vibration Sensors & Transmitters",
