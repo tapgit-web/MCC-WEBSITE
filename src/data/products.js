@@ -855,7 +855,7 @@ const products = [
       { no: 1, description: "Body", material: "WCB / SS 304 / SS 316" },
       { no: 2, description: "End Connector", material: "WCB / SS 304 / SS 316" },
       { no: 3, description: "Ball", material: "SS 304 / SS 316" },
-      { no: 4, description: "Ball Seat", material: "PTFE / CFT / GFT" },
+      { no: 4, description: "Seat", material: "PTFE / CFT / GFT" },
       { no: 5, description: "Stem", material: "AISI 410 / SS 304 / SS 316" },
       { no: 6, description: "Gland Bush", material: "SS 304" },
       { no: 7, description: "Stem Seal", material: "PTFE / CFT / GFT" },
