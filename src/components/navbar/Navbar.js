@@ -125,30 +125,24 @@ const MEGA_NAV_CATEGORIES = [
     id: "condition",
     label: "Condition Monitoring",
     slug: "condition monitoring",
-    badge: "9 Models",
+    badge: "3 Models",
     sections: [
       {
-        title: "Diagnostic Electronics (3 Models)",
+        title: "Diagnostic Electronics",
         items: [
           { name: "Diagnostic Electronics - VSE100", path: "/product/120" },
-          { name: "Diagnostic Electronics (PROFINET) - VSE150", path: "/product/121" },
-          { name: "Field-Mount Diagnostic Electronics - VSE950", path: "/product/122" },
         ],
       },
       {
-        title: "Accelerometers (3 Models)",
+        title: "Accelerometers",
         items: [
-          { name: "Accelerometer - VSA001", path: "/product/123" },
-          { name: "Accelerometer (Integrated Cable) - VSA002", path: "/product/124" },
-          { name: "High-Range Accelerometer - VSA201", path: "/product/125" },
+          { name: "Accelerometer - VSA001", path: "/product/121" },
         ],
       },
       {
-        title: "Vibration Sensors & Transmitters (3 Models)",
+        title: "Vibration Sensors & Transmitters",
         items: [
-          { name: "Vibration Transmitter - VTV122", path: "/product/126" },
-          { name: "Vibration Monitor - VKV021", path: "/product/127" },
-          { name: "IO-Link Vibration Sensor - VVB001", path: "/product/128" },
+          { name: "Vibration Transmitter - VTV122", path: "/product/122" },
         ],
       },
     ],

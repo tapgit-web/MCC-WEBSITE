@@ -58,14 +58,8 @@ import TransmitterPneumaticApplication from "../components/images/product/pressu
 import TransmittersHazardousApplication from "../components/images/product/pressure/Transmitters_Hazardous_Application.png"
 //condition monitoring
 import vse100Img from "../components/images/product/condition-monitoring/vse100.jpg"
-import vse150Img from "../components/images/product/condition-monitoring/vse150.jpg"
-import vse950Img from "../components/images/product/condition-monitoring/vse950.jpg"
 import vsa001Img from "../components/images/product/condition-monitoring/vsa001.jpg"
-import vsa002Img from "../components/images/product/condition-monitoring/vsa002.jpg"
-import vsa201Img from "../components/images/product/condition-monitoring/vsa201.jpg"
 import vtv122Img from "../components/images/product/condition-monitoring/vtv122.jpg"
-import vkv021Img from "../components/images/product/condition-monitoring/vkv021.jpg"
-import vvb001Img from "../components/images/product/condition-monitoring/vvb001.jpg"
 const products = [
   // Flow Measurement (Hierarchical Categories matching Image 2)
   {
@@ -1305,7 +1299,7 @@ const products = [
     ],
   },
 
-  // Condition Monitoring - Diagnostic Electronics
+  // Condition Monitoring
   {
     id: 120,
     name: "Diagnostic Electronics - VSE100",
@@ -1332,55 +1326,6 @@ const products = [
   },
   {
     id: 121,
-    name: "Diagnostic Electronics (PROFINET) - VSE150",
-    subName: "4-Channel DIN-Rail Diagnostic Unit with PROFINET IO Interface",
-    type: "condition monitoring",
-    typeName: "Diagnostic Electronics",
-    price: 4500,
-    image: vse150Img,
-    description: "DIN-rail mounted 4-channel vibration diagnostic electronics equipped with an integrated PROFINET IO fieldbus interface for direct PLC/SCADA integration and continuous online condition monitoring.",
-    features: [
-      "4 dynamic vibration inputs supporting 0–10 mA, IEPE, and 0–20 mA signals",
-      "2 static analogue process inputs (0–20 mA, 12-bit resolution) and 8 configurable I/Os",
-      "Integrated PROFINET IO interface for seamless industrial automation networking",
-      "Real-time FFT and time-domain diagnostics for bearing and gear fault detection",
-      "Compact IP20 DIN-rail housing configured via VES004 parameter software",
-    ],
-    specifications: [
-      { no: 1, description: "Dynamic Inputs", material: "4 Channels (0...10 mA / IEPE / 0...20 mA)" },
-      { no: 2, description: "Frequency Range", material: "0...12,000 Hz (16-bit, 100 kSamples)" },
-      { no: 3, description: "Process Inputs", material: "2 Static Analogue (0...20 mA, 12-bit)" },
-      { no: 4, description: "Fieldbus Interface", material: "PROFINET IO (Ethernet)" },
-      { no: 5, description: "Housing & Mounting", material: "IP20 Control Cabinet DIN-Rail" },
-    ],
-  },
-  {
-    id: 122,
-    name: "Field-Mount Diagnostic Electronics - VSE950",
-    subName: "IP67 Decentralized 4-Channel PROFINET Diagnostic Unit",
-    type: "condition monitoring",
-    typeName: "Diagnostic Electronics",
-    price: 4500,
-    image: vse950Img,
-    description: "Rugged IP67 die-cast aluminum diagnostic electronics designed for decentralized field mounting directly near industrial machinery, eliminating long sensor cable runs and separate control cabinets.",
-    features: [
-      "IP67 heavy-duty aluminum housing with standardized M12 field connectors",
-      "4 dynamic 16-bit vibration channels (0–10 mA / IEPE / 4–20 mA) up to 12,000 Hz",
-      "2 process value inputs (HTL pulse up to 100 kHz and 4–20 mA current)",
-      "Integrated PROFINET IO interface for decentralized plant topologies",
-      "On-board history memory and sub-millisecond local alarm outputs",
-    ],
-    specifications: [
-      { no: 1, description: "Dynamic Inputs", material: "4 Channels (0...10 mA / IEPE / 4...20 mA)" },
-      { no: 2, description: "Frequency Range", material: "0.1...12,000 Hz (16-bit, 100 kSamples)" },
-      { no: 3, description: "Process Inputs", material: "IN1 Pulse/HTL (100 kHz); IN2 4...20 mA" },
-      { no: 4, description: "Fieldbus Interface", material: "PROFINET IO (M12)" },
-      { no: 5, description: "Protection Rating", material: "IP67 Field-Mount Aluminum" },
-    ],
-  },
-  // Condition Monitoring - Accelerometers
-  {
-    id: 123,
     name: "Accelerometer - VSA001",
     subName: "Industrial MEMS Capacitive Accelerometer (±25 g)",
     type: "condition monitoring",
@@ -1404,56 +1349,7 @@ const products = [
     ],
   },
   {
-    id: 124,
-    name: "Accelerometer (Integrated Cable) - VSA002",
-    subName: "Broadband MEMS Accelerometer with M16 Thread & Shielded Cable",
-    type: "condition monitoring",
-    typeName: "Accelerometers",
-    price: 4500,
-    image: vsa002Img,
-    description: "Industrial MEMS accelerometer featuring an extended 1–10,000 Hz frequency range, M16x1.5 mounting thread, and an integrated shielded cable for direct connection to VSE diagnostic units.",
-    features: [
-      "Extended frequency response from 1 to 10,000 Hz for high-speed bearing diagnostics",
-      "±25 g acceleration measuring range with capacitive MEMS stability",
-      "Integrated shielded cable with sealed gland for harsh industrial environments",
-      "0–10 mA current output compatible with VSE diagnostic electronics",
-      "316L stainless steel body with IP67 ingress protection",
-    ],
-    specifications: [
-      { no: 1, description: "Measuring Principle", material: "Capacitive MEMS" },
-      { no: 2, description: "Measuring Range", material: "-25 to +25 g" },
-      { no: 3, description: "Frequency Range", material: "1...10,000 Hz" },
-      { no: 4, description: "Output & Supply", material: "0...10 mA / 7.2...10.8 V DC" },
-      { no: 5, description: "Housing & Mounting", material: "SS 316L / IP67 (M16x1.5, Integrated Cable)" },
-    ],
-  },
-  {
-    id: 125,
-    name: "High-Range Accelerometer - VSA201",
-    subName: "High-Impact MEMS Accelerometer (±250 g)",
-    type: "condition monitoring",
-    typeName: "Accelerometers",
-    price: 4500,
-    image: vsa201Img,
-    description: "High-range capacitive MEMS accelerometer rated up to ±250 g for heavy-impact rotating machinery, crushers, presses, and high-vibration industrial drives.",
-    features: [
-      "Ultra-wide ±250 g measuring range for high-shock and heavy-duty machinery",
-      "1–6,000 Hz frequency response with 0–10 mA current loop output",
-      "316L stainless steel cylindrical housing with M8x1.25 mounting stud",
-      "High environmental protection rated IP67 / IP68 / IP69K",
-      "Operating temperature range from -30°C to +125°C",
-    ],
-    specifications: [
-      { no: 1, description: "Measuring Principle", material: "Capacitive MEMS" },
-      { no: 2, description: "Measuring Range", material: "-250 to +250 g" },
-      { no: 3, description: "Frequency Range", material: "1...6,000 Hz" },
-      { no: 4, description: "Output & Supply", material: "0...10 mA / 7.2...10.8 V DC" },
-      { no: 5, description: "Housing & Protection", material: "SS 316L / IP67, IP68, IP69K (M8x1.25)" },
-    ],
-  },
-  // Condition Monitoring - Vibration Sensors & Transmitters
-  {
-    id: 126,
+    id: 122,
     name: "Vibration Transmitter - VTV122",
     subName: "2-Wire 4–20 mA RMS Vibration Velocity Transmitter (ISO 10816)",
     type: "condition monitoring",
@@ -1474,54 +1370,6 @@ const products = [
       { no: 3, description: "Output & Supply", material: "4...20 mA (2-Wire) / 9.6...32 V DC" },
       { no: 4, description: "Accuracy", material: "< ±3% of Final Value" },
       { no: 5, description: "Housing & Protection", material: "SS 316L / IP67, IP68, IP69K (M12)" },
-    ],
-  },
-  {
-    id: 127,
-    name: "Vibration Monitor - VKV021",
-    subName: "Vibration Switch & 4–20 mA Transmitter with Setting Rings",
-    type: "condition monitoring",
-    typeName: "Vibration Sensors & Transmitters",
-    price: 4500,
-    image: vkv021Img,
-    description: "Self-contained vibration monitor combining a 4–20 mA analogue output with a PNP switching alarm output and intuitive mechanical setting rings for quick switch-point and delay adjustment without software.",
-    features: [
-      "Dual output: 1x NC DC PNP switching output (500 mA) + 1x 4–20 mA analogue output",
-      "Mechanical setting rings for easy switch point and response delay (1–60 s) setup",
-      "0–25 mm/s RMS velocity range across 10–1,000 Hz per DIN ISO 10816",
-      "316L stainless steel base with IP67 protection and M12 connector",
-      "Detects unbalance, misalignment, and mechanical looseness early",
-    ],
-    specifications: [
-      { no: 1, description: "Measuring Range", material: "0...25 mm/s (RMS)" },
-      { no: 2, description: "Frequency Range", material: "10...1,000 Hz (ISO 10816)" },
-      { no: 3, description: "Outputs", material: "1x PNP (NC, 500 mA) + 4...20 mA" },
-      { no: 4, description: "Supply & Temp", material: "18...32 V DC / -25...+80°C" },
-      { no: 5, description: "Housing & Protection", material: "SS 316L, PBT, PC / IP67 (M12)" },
-    ],
-  },
-  {
-    id: 128,
-    name: "IO-Link Vibration Sensor - VVB001",
-    subName: "Multi-Parameter Broadband Vibration & Temperature Sensor (IO-Link)",
-    type: "condition monitoring",
-    typeName: "Vibration Sensors & Transmitters",
-    price: 4500,
-    image: vvb001Img,
-    description: "Smart multi-parameter vibration and temperature sensor with IO-Link connectivity and broadband 2–10,000 Hz response, simultaneously monitoring velocity (v-RMS) and acceleration (a-Peak/a-RMS) to catch both unbalance and bearing wear.",
-    features: [
-      "Broadband 2–10,000 Hz frequency range detects unbalance, misalignment, and bearing wear",
-      "Simultaneous v-RMS velocity (0–45 mm/s) and acceleration (0–50 g) monitoring",
-      "2x configurable digital switching outputs (PNP/NPN) plus IO-Link interface",
-      "316L stainless steel housing rated IP67 / IP68 / IP69K with M12 connector",
-      "Integrated temperature monitoring for comprehensive machine health diagnostics",
-    ],
-    specifications: [
-      { no: 1, description: "Velocity & Accel Range", material: "0...45 mm/s (v-RMS) / 0...50 g" },
-      { no: 2, description: "Frequency Range", material: "2...10,000 Hz (Broadband)" },
-      { no: 3, description: "Outputs & Comms", material: "2x Digital (PNP/NPN) + IO-Link" },
-      { no: 4, description: "Supply Voltage", material: "18...30 V DC" },
-      { no: 5, description: "Protection Rating", material: "SS 316L / IP67, IP68, IP69K (M12)" },
     ],
   },
 ];

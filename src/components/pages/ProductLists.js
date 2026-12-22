@@ -295,7 +295,7 @@ const CATEGORY_SHOWCASE = [
         name: "Condition Monitoring",
         slug: "condition monitoring",
         image: vibrationImg,
-        count: "9 Models",
+        count: "3 Models",
         subtitle: "Diagnostic electronics, accelerometers, vibration sensors and transmitters.",
       },
     ],
