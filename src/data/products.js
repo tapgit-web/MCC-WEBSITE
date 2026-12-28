@@ -58,7 +58,7 @@ import TransmitterPneumaticApplication from "../components/images/product/pressu
 import TransmittersHazardousApplication from "../components/images/product/pressure/Transmitters_Hazardous_Application.png"
 //condition monitoring
 import vse100Img from "../components/images/product/condition-monitoring/vse100.jpg"
-import vsa001Img from "../components/images/product/condition-monitoring/vsa001.jpg"
+import vsa001Img from "../components/images/product/condition-monitoring/vsa001.png"
 import vtv122Img from "../components/images/product/condition-monitoring/vtv122.jpg"
 const products = [
   // Flow Measurement (Hierarchical Categories matching Image 2)
