@@ -15,7 +15,7 @@ import BtuMeterUltrasonic from "../components/images/product/flow/BTUMeter_Ultra
 import ThermalMass from "../components/images/product/flow/THERMAL MASS FLOWMETER1.jpg"
 import FullBoreThermalMass from "../components/images/product/flow/FullBore_ThermalMass.jpg"
 import ThermalMassInsertion from "../components/images/product/flow/ThermalMass_Insertion.jpg"
-import FuelGasThermalMass from "../components/images/product/flow/FuelGas_ThermalMass_ATEX.png"
+import FuelGasThermalMass from "../components/images/product/flow/FuelGas_ThermalMass_ATEX.jpg"
 // level
 import RadarLevel from "../components/images/product/level/RadarLevel_Transmitter.png"
 import GuidedWaveradarLevel from "../components/images/product/level/GuidedWaveRadar_Level.png"
