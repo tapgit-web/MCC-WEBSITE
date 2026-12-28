@@ -24,7 +24,7 @@ import DPLevel from "../components/images/product/level/DPLevel.jpeg"
 import PointLevel from "../components/images/product/level/PointLevel_Sensor.png"
 import Hydrostatical from "../components/images/product/level/Hydrostatic_Level.png"
 import CapacitanceLevel from "../components/images/product/level/Capacitance Level.jpeg"
-import Float from "../components/images/product/level/Float.jpeg"
+import Float from "../components/images/product/level/Float_Level_Switch.png"
 // valve
 import pcsball2 from "../components/images/product/valve/2pcsballvalve.png"
 import pcsball3 from "../components/images/product/valve/3pcsballvalve.png"
