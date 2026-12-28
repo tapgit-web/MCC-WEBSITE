@@ -39,6 +39,7 @@ import LinedlugtypeButterfly from "../components/images/product/valve/Linedlug t
 import feppfaLineedButterfly from "../components/images/product/valve/feppfaLineedButterfly.png"
 import SphericalDiscValveImg from "../components/images/product/valve/spherical_disc_valve.jpg"
 import GlobeControlValveImg from "../components/images/product/valve/globe_control_valve.png"
+import SpecialPurposeValveImg from "../components/images/product/valve/special_purpose_valve.jpg"
 // Temperature
 import float1 from "../components/images/product/temperature/float.png"
 import Head1 from "../components/images/product/temperature/head.png"
@@ -1297,6 +1298,16 @@ const products = [
       { no: 12, description: "Manual Overrides", material: "Top mounted version up to size 4\"; Side mounted version recommended above size 4\"" },
       { no: 13, description: "Accessories", material: "Pneumatic Valve Positioner, Electro Pneumatic (E/P) Valve Positioner, Air Filter Regulator, Air Lock Relay, Air Volume Booster, Limit Switch, Proximity Switch, Solenoid Valve, Position Transmitter, Quick Exhaust Valve, Volume Tank, etc." },
     ],
+  },
+  {
+    id: 66,
+    name: "Special Purpose Valve",
+    subName: "Custom Dual-Actuated Industrial Special Purpose Valve",
+    type: "Valve",
+    typeName: "Specialty Valve",
+    price: 4500,
+    image: SpecialPurposeValveImg,
+    description: "Special Purpose Valve is part of Madras Control Component's Specialty Valve portfolio, engineered for specialized industrial process control, dual-actuated isolation, and demanding plant integration.",
   },
 
   // Condition Monitoring

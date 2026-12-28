@@ -314,14 +314,14 @@ const CATEGORY_SHOWCASE = [
         name: "Butterfly Valves",
         slug: "butterfly valve",
         image: bfvImg,
-        count: "5 Models",
+        count: "6 Models",
         subtitle: "Wafer, lug, double flange, PFA/FEP lined, and spherical disc valves.",
       },
       {
         name: "All Control & ON/OFF Valves",
         slug: "valve",
         image: valveImg,
-        count: "12 Models",
+        count: "14 Models",
         subtitle: "Comprehensive range of industrial quarter-turn, rotary, and specialty control valves.",
       },
       {

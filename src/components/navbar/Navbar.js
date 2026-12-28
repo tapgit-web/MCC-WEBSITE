@@ -151,7 +151,7 @@ const MEGA_NAV_CATEGORIES = [
     id: "valves",
     label: "Control & ON/OFF Valves",
     slug: "valve",
-    badge: "13 Models",
+    badge: "14 Models",
     sections: [
       {
         title: "Ball Valves (7 Models)",
@@ -166,13 +166,14 @@ const MEGA_NAV_CATEGORIES = [
         ],
       },
       {
-        title: "Butterfly & Specialty Valves (5 Models)",
+        title: "Butterfly & Specialty Valves (6 Models)",
         items: [
           { name: "Rubber Lined Butterfly Valve", path: "/product/58" },
           { name: "Double Flanged Butterfly Valve", path: "/product/59" },
           { name: "Lug Type Butterfly Valve", path: "/product/60" },
           { name: "FEP / PFA Lined Butterfly Valve", path: "/product/61" },
           { name: "Spherical Disc Valve", path: "/product/64" },
+          { name: "Special Purpose Valve", path: "/product/66" },
         ],
       },
       {
