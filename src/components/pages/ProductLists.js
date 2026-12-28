@@ -19,7 +19,7 @@ import BtuMeter from "../images/product/flow/BTUMeter_Chiller.png";
 import BtuMeterHeat from "../images/product/flow/BTUMeter_Heat.png";
 import BtuMeterUltrasonic from "../images/product/flow/BTUMeter_Ultrasonic.png";
 import ThermalMass from "../images/product/flow/THERMAL MASS FLOWMETER1.jpg";
-import FullBoreThermalMass from "../images/product/flow/FullBore_ThermalMass.png";
+import FullBoreThermalMass from "../images/product/flow/FullBore_ThermalMass.jpg";
 import ThermalMassInsertion from "../images/product/flow/ThermalMass_Insertion.jpg";
 import FuelGasThermalMass from "../images/product/flow/FuelGas_ThermalMass_ATEX.png";
 import levelImg from "../images/product/level/RadarLevel.jpeg";

@@ -13,7 +13,7 @@ import BtuMeter from "../components/images/product/flow/BTUMeter_Chiller.png"
 import BtuMeterHeat from "../components/images/product/flow/BTUMeter_Heat.png"
 import BtuMeterUltrasonic from "../components/images/product/flow/BTUMeter_Ultrasonic.png"
 import ThermalMass from "../components/images/product/flow/THERMAL MASS FLOWMETER1.jpg"
-import FullBoreThermalMass from "../components/images/product/flow/FullBore_ThermalMass.png"
+import FullBoreThermalMass from "../components/images/product/flow/FullBore_ThermalMass.jpg"
 import ThermalMassInsertion from "../components/images/product/flow/ThermalMass_Insertion.jpg"
 import FuelGasThermalMass from "../components/images/product/flow/FuelGas_ThermalMass_ATEX.png"
 // level
