@@ -274,7 +274,7 @@ const CATEGORY_SHOWCASE = [
         name: "Level Measurement",
         slug: "level measurement",
         image: levelImg,
-        count: "8 Models",
+        count: "10 Models",
         subtitle: "Radar, guided wave radar, ultrasonic, DP, capacitance & float level switches.",
       },
       {

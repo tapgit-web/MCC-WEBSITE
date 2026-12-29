@@ -25,6 +25,8 @@ import PointLevel from "../components/images/product/level/PointLevel_Sensor.png
 import Hydrostatical from "../components/images/product/level/Hydrostatic_Level.png"
 import CapacitanceLevel from "../components/images/product/level/Capacitance Level.jpeg"
 import Float from "../components/images/product/level/Float.jpeg"
+import FpsLevelSwitch from "../components/images/product/level/fps.jpg"
+import FgsoLevelSwitch from "../components/images/product/level/fgso.jpg"
 // valve
 import pcsball2 from "../components/images/product/valve/2pcsballvalve.png"
 import pcsball3 from "../components/images/product/valve/3pcsballvalve.png"
@@ -467,6 +469,56 @@ const products = [
     type: "Level Measurement",
     price: 2999,
     image: Float,
+  },
+  {
+    id: 29,
+    name: "Magnetic Float Operated Pivoted Level Switch - FPS",
+    subName: "Side-Mounted Glandless Magnetic Float Point Level Switch",
+    type: "Level Measurement",
+    typeName: "Point Level & Switches",
+    price: 2999,
+    image: FpsLevelSwitch,
+    description: "Economical, rugged, glandless magnetic float operated pivoted level switch ideal for high, low, or intermediate point level switching in tanks with inaccessible tops or bottoms.",
+    features: [
+      "Dual-magnet repulsion snap-action mechanism with glandless, leak-free transmission",
+      "Side-mounted design ideal for tanks with inaccessible tops or bottoms",
+      "High repeatability (±1 mm) with fixed or adjustable switching differential options",
+      "Available in SS 304, SS 316, SS 316L, PP, or PVDF wetted parts",
+      "Weatherproof IP66 or Flameproof Ex-d Gr. IIB/IIC T6 cast aluminum enclosure",
+    ],
+    specifications: [
+      { no: 1, description: "Wetted Parts (MOC)", material: "SS 304 / SS 316 / PP / PVDF" },
+      { no: 2, description: "Max. Temperature", material: "150°C (Std) / 250°C (HT) / 350°C (VHT)" },
+      { no: 3, description: "Max. Pressure", material: "20 kg/cm²" },
+      { no: 4, description: "Liquid Density", material: "≥ 0.6 g/cm³" },
+      { no: 5, description: "Contacts & Rating", material: "5A, 250 VAC / 24 VDC (SPDT / DPDT)" },
+      { no: 6, description: "Enclosure", material: "Cast Al IP66 or Ex-d Gr. IIB / IIC" },
+    ],
+  },
+  {
+    id: 30,
+    name: "Magnetic Float Guided Level Switch - FGSO",
+    subName: "Top-Mounted Single / Multi-Point Magnetic Float Guided Level Switch",
+    type: "Level Measurement",
+    typeName: "Point Level & Switches",
+    price: 2999,
+    image: FgsoLevelSwitch,
+    description: "Cost-effective and reliable top-mounted magnetic float guided level switch for single or multiple liquid level sensing and control in open or pressurized tanks containing conductive or non-conductive liquids.",
+    features: [
+      "Top-mounted guide tube with hermetically sealed glass-encapsulated reed switches",
+      "Supports single or multiple switching points (1 to 4 levels) up to 3,000 mm range",
+      "Suitable for conductive and non-conductive liquids, including liquid-liquid interface",
+      "Direct PLC/DCS/SCADA connection or amplified switching via level controller",
+      "Available with IP66 weatherproof, Ex-d flameproof, or intrinsically safe options",
+    ],
+    specifications: [
+      { no: 1, description: "Operating Range", material: "Up to 3,000 mm" },
+      { no: 2, description: "Wetted Parts (MOC)", material: "SS 304 / SS 316 / PP / PVDF" },
+      { no: 3, description: "Max. Temperature", material: "150°C" },
+      { no: 4, description: "Max. Pressure", material: "10 kg/cm²" },
+      { no: 5, description: "Liquid Density", material: "≥ 0.6 g/cm³" },
+      { no: 6, description: "Contacts & Enclosure", material: "40VA (NO) / 60VA (C/O); IP66 or Ex-d Gr. IIB / IIC" },
+    ],
   },
 
   // Pressure Measurement

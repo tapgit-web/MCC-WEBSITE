@@ -50,7 +50,7 @@ const MEGA_NAV_CATEGORIES = [
     id: "level",
     label: "Level Measurement",
     slug: "level measurement",
-    badge: "8 Models",
+    badge: "10 Models",
     sections: [
       {
         title: "Non-Contact Level Transmitters",
@@ -73,6 +73,8 @@ const MEGA_NAV_CATEGORIES = [
         items: [
           { name: "Point Level Switch", path: "/product/25" },
           { name: "Float Switch", path: "/product/28" },
+          { name: "Magnetic Float Pivoted Level Switch - FPS", path: "/product/29" },
+          { name: "Magnetic Float Guided Level Switch - FGSO", path: "/product/30" },
         ],
       },
     ],
@@ -331,8 +333,7 @@ const Navbar = () => {
                 <NavLink
                   to="/products"
                   className={({ isActive }) =>
-                    `cira-nav-link cira-nav-dropdown-btn ${
-                      isActive || location.pathname.startsWith("/product") ? "is-active" : ""
+                    `cira-nav-link cira-nav-dropdown-btn ${isActive || location.pathname.startsWith("/product") ? "is-active" : ""
                     }`
                   }
                   aria-expanded={dropdownOpen}
@@ -499,8 +500,7 @@ const Navbar = () => {
                   <NavLink
                     to="/products"
                     className={({ isActive }) =>
-                      `cira-mobile-link cira-mobile-link--products ${
-                        isActive || location.pathname.startsWith("/product") ? "active" : ""
+                      `cira-mobile-link cira-mobile-link--products ${isActive || location.pathname.startsWith("/product") ? "active" : ""
                       }`
                     }
                     onClick={() => setMenuOpen(false)}
