@@ -129,12 +129,6 @@
   align-items: start;
 }
 
-@media (min-width: 992px) {
-  .cira-contact-grid {
-    grid-template-columns: 1.05fr 0.95fr;
-  }
-}
-
 .cira-form-panel {
   background: #ffffff;
   border: 1px solid var(--cira-border);
