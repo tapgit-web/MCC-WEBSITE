@@ -314,14 +314,14 @@ const CATEGORY_SHOWCASE = [
         name: "Butterfly Valves",
         slug: "butterfly valve",
         image: bfvImg,
-        count: "6 Models",
+        count: "5 Models",
         subtitle: "Wafer, lug, double flange, PFA/FEP lined, and spherical disc valves.",
       },
       {
         name: "All Control & ON/OFF Valves",
         slug: "valve",
         image: valveImg,
-        count: "14 Models",
+        count: "12 Models",
         subtitle: "Comprehensive range of industrial quarter-turn, rotary, and specialty control valves.",
       },
       {
@@ -767,15 +767,15 @@ function ProductLists() {
                 <ul className="cira-plc-list">
                   <li>
                     <FiCheckCircle aria-hidden="true" />
-                    <span>PLC / DCS Panel Design, Fabrication &amp; FAT</span>
+                    <span>PLC / DCS Panel Design &amp; Fabrication</span>
                   </li>
                   <li>
                     <FiCheckCircle aria-hidden="true" />
-                    <span>SCADA / HMI Visualization, Alarming &amp; Historian Setup</span>
+                    <span>SCADA / HMI Visualization, Alarming &amp; Historic Data</span>
                   </li>
                   <li>
                     <FiCheckCircle aria-hidden="true" />
-                    <span>Legacy Control System Migration &amp; Fieldbus / HART Integration</span>
+                    <span>Legacy Control System Migration &amp; Fieldbus</span>
                   </li>
                   <li>
                     <FiCheckCircle aria-hidden="true" />
