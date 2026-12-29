@@ -321,7 +321,7 @@ const CATEGORY_SHOWCASE = [
         name: "All Control & ON/OFF Valves",
         slug: "valve",
         image: valveImg,
-        count: "12 Models",
+        count: "14 Models",
         subtitle: "Comprehensive range of industrial quarter-turn, rotary, and specialty control valves.",
       },
       {

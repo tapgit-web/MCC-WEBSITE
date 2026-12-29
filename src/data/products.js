@@ -24,7 +24,7 @@ import DPLevel from "../components/images/product/level/DPLevel.jpeg"
 import PointLevel from "../components/images/product/level/PointLevel_Sensor.png"
 import Hydrostatical from "../components/images/product/level/Hydrostatic_Level.png"
 import CapacitanceLevel from "../components/images/product/level/Capacitance Level.jpeg"
-import Float from "../components/images/product/level/Float_Level_Switch.png"
+import Float from "../components/images/product/level/Float.jpeg"
 // valve
 import pcsball2 from "../components/images/product/valve/2pcsballvalve.png"
 import pcsball3 from "../components/images/product/valve/3pcsballvalve.png"
@@ -59,7 +59,7 @@ import TransmitterPneumaticApplication from "../components/images/product/pressu
 import TransmittersHazardousApplication from "../components/images/product/pressure/Transmitters_Hazardous_Application.png"
 //condition monitoring
 import vse100Img from "../components/images/product/condition-monitoring/vse100.jpg"
-import vsa001Img from "../components/images/product/condition-monitoring/vsa001.png"
+import vsa001Img from "../components/images/product/condition-monitoring/vsa001.jpg"
 import vtv122Img from "../components/images/product/condition-monitoring/vtv122.jpg"
 const products = [
   // Flow Measurement (Hierarchical Categories matching Image 2)
@@ -1302,12 +1302,12 @@ const products = [
   {
     id: 66,
     name: "Special Purpose Valve",
-    subName: "Custom Dual-Actuated Industrial Special Purpose Valve",
+    subName: "Custom Dual-Actuated Special Purpose Process Valve",
     type: "Valve",
     typeName: "Specialty Valve",
     price: 4500,
     image: SpecialPurposeValveImg,
-    description: "Special Purpose Valve is part of Madras Control Component's Specialty Valve portfolio, engineered for specialized industrial process control, dual-actuated isolation, and demanding plant integration.",
+    description: "Special Purpose Valve is part of Madras Control Component's Specialty Valve portfolio, custom-engineered with dual pneumatic actuators, limit switch feedback, and precision stainless steel trim for demanding process isolation and control applications.",
   },
 
   // Condition Monitoring
