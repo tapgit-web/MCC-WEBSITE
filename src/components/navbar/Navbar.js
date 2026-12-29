@@ -193,12 +193,9 @@ const MEGA_NAV_CATEGORIES = [
     badge: "Turnkey",
     sections: [
       {
-        title: "Industrial Automation Systems",
+        title: "",
         items: [
-          { name: "PLC / DCS Panel Design & Integration", path: "/products/plc%20%26%20dcs%20solutions" },
-          { name: "SCADA / HMI Visualization & Historians", path: "/products/plc%20%26%20dcs%20solutions" },
-          { name: "Legacy DCS Migration & Fieldbus", path: "/products/plc%20%26%20dcs%20solutions" },
-          { name: "Site Commissioning & AMC Support", path: "/products/plc%20%26%20dcs%20solutions" },
+          { name: "PLC & DCS Solutions", path: "/products/plc%20%26%20dcs%20solutions" },
         ],
       },
     ],
@@ -419,12 +416,14 @@ const Navbar = () => {
                         </div>
 
                         <div className="cira-ifm-content__grid">
-                          {currentCategory.sections.map((sec) => (
-                            <div key={sec.title} className="cira-ifm-col">
-                              <div className="cira-ifm-col__header">
-                                <span className="cira-ifm-col__title">{sec.title}</span>
-                                <div className="cira-ifm-col__line" aria-hidden="true" />
-                              </div>
+                          {currentCategory.sections.map((sec, sIdx) => (
+                            <div key={sec.title || sIdx} className="cira-ifm-col">
+                              {sec.title && (
+                                <div className="cira-ifm-col__header">
+                                  <span className="cira-ifm-col__title">{sec.title}</span>
+                                  <div className="cira-ifm-col__line" aria-hidden="true" />
+                                </div>
+                              )}
                               <ul className="cira-ifm-col__list">
                                 {sec.items.map((it) => (
                                   <li key={it.name}>
