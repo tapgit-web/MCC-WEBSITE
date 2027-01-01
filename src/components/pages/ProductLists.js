@@ -369,6 +369,32 @@ const CATEGORY_META = {
   "plc & dcs solutions": { title: "PLC & DCS Solutions", group: "Control Valves & Automation" },
 };
 
+const CATEGORY_PDF_MAP = {
+  "flow measurement": "/pdf/catalogues/flow-measurement.pdf",
+  "flow meter": "/pdf/catalogues/flow-measurement.pdf",
+  "flow-meter": "/pdf/catalogues/flow-measurement.pdf",
+  "flow": "/pdf/catalogues/flow-measurement.pdf",
+  "level measurement": "/pdf/catalogues/level-measurement.pdf",
+  "level meter": "/pdf/catalogues/level-measurement.pdf",
+  "level": "/pdf/catalogues/level-measurement.pdf",
+  "pressure measurement": "/pdf/catalogues/pressure-measurement.pdf",
+  "pressure": "/pdf/catalogues/pressure-measurement.pdf",
+  "temperature measurement": "/pdf/catalogues/temperature-measurement.pdf",
+  "temperature": "/pdf/catalogues/temperature-measurement.pdf",
+  "condition monitoring": "/pdf/catalogues/condition-monitoring.pdf",
+  "vibration monitoring": "/pdf/catalogues/condition-monitoring.pdf",
+  "vibration": "/pdf/catalogues/condition-monitoring.pdf",
+  "ball valve": "/pdf/catalogues/ball-valves.pdf",
+  "ball valves": "/pdf/catalogues/ball-valves.pdf",
+  "butterfly valve": "/pdf/catalogues/butterfly-valves.pdf",
+  "butterfly valves": "/pdf/catalogues/butterfly-valves.pdf",
+  "valve": "/pdf/catalogues/control-valves.pdf",
+  "valves": "/pdf/catalogues/control-valves.pdf",
+  "control valves": "/pdf/catalogues/control-valves.pdf",
+  "plc & dcs solutions": "/pdf/catalogues/plc-dcs-solutions.pdf",
+  "plc & dcs": "/pdf/catalogues/plc-dcs-solutions.pdf",
+};
+
 function ProductLists() {
   const { category } = useParams();
   const navigate = useNavigate();
@@ -380,6 +406,18 @@ function ProductLists() {
   const rawCategory = category ? decodeURIComponent(category).trim().toLowerCase() : "";
   const selectedCategory = rawCategory;
   const isOverview = !rawCategory;
+  const categoryPdfUrl = CATEGORY_PDF_MAP[selectedCategory] || "";
+
+  const openCategoryCatalogue = (pdfUrl, title, image) => {
+    setSelectedPdfProduct({
+      name: `${title} Catalogue`,
+      pdf: pdfUrl,
+      image,
+      typeName: title,
+      type: title,
+    });
+    setIsPdfModalOpen(true);
+  };
   const isPlcDcs = selectedCategory === "plc & dcs solutions";
   const isFlowPage =
     selectedCategory === "flow measurement" ||
@@ -739,6 +777,19 @@ function ProductLists() {
                           <span>View {cat.name} Products</span>
                           <FiArrowRight aria-hidden="true" />
                         </div>
+                        {CATEGORY_PDF_MAP[cat.slug] && (
+                          <button
+                            type="button"
+                            className="cira-btn cira-btn--outline cira-btn--sm mt-3 w-100 d-inline-flex justify-content-center align-items-center"
+                            onClick={(e) => {
+                              e.preventDefault();
+                              e.stopPropagation();
+                              openCategoryCatalogue(CATEGORY_PDF_MAP[cat.slug], cat.name, cat.image);
+                            }}
+                          >
+                            <FiFileText aria-hidden="true" /> Category Catalogue PDF
+                          </button>
+                        )}
                       </div>
                     </Link>
                   ))}
@@ -784,7 +835,14 @@ function ProductLists() {
                 </ul>
 
                 <div className="d-flex flex-wrap gap-3 mt-4">
-                  <Link to="/Contact" className="cira-btn cira-btn--primary">
+                  <button
+                    type="button"
+                    className="cira-btn cira-btn--primary"
+                    onClick={() => openCategoryCatalogue(CATEGORY_PDF_MAP["plc & dcs solutions"], "PLC & DCS Solutions", plcImg)}
+                  >
+                    <FiFileText aria-hidden="true" /> View Catalogue PDF
+                  </button>
+                  <Link to="/Contact" className="cira-btn cira-btn--navy">
                     <FiCpu aria-hidden="true" /> Request Automation Proposal
                   </Link>
                   <Link to="/products/flow%20measurement" className="cira-btn cira-btn--outline">
@@ -835,6 +893,17 @@ function ProductLists() {
                     );
                   })}
                 </nav>
+                {categoryPdfUrl && (
+                  <div className="p-3 pt-0">
+                    <button
+                      type="button"
+                      className="cira-btn cira-btn--primary cira-btn--sm w-100 d-inline-flex justify-content-center align-items-center"
+                      onClick={() => openCategoryCatalogue(categoryPdfUrl, displayTitle, flowImg)}
+                    >
+                      <FiFileText aria-hidden="true" /> Flow Catalogue PDF
+                    </button>
+                  </div>
+                )}
               </div>
             </aside>
 
@@ -914,15 +983,26 @@ function ProductLists() {
                 Showing <strong>{filtered.length}</strong>{" "}
                 {filtered.length === 1 ? "product" : "products"} in {displayTitle}
               </p>
-              {searchQuery && (
-                <button
-                  type="button"
-                  className="cira-clear-btn"
-                  onClick={() => setSearchQuery("")}
-                >
-                  Clear search
-                </button>
-              )}
+              <div className="d-flex flex-wrap align-items-center gap-2">
+                {categoryPdfUrl && (
+                  <button
+                    type="button"
+                    className="cira-btn cira-btn--primary cira-btn--sm"
+                    onClick={() => openCategoryCatalogue(categoryPdfUrl, displayTitle, filtered[0]?.image)}
+                  >
+                    <FiFileText aria-hidden="true" /> View {displayTitle} Catalogue (PDF)
+                  </button>
+                )}
+                {searchQuery && (
+                  <button
+                    type="button"
+                    className="cira-clear-btn"
+                    onClick={() => setSearchQuery("")}
+                  >
+                    Clear search
+                  </button>
+                )}
+              </div>
             </div>
 
             {filtered.length === 0 ? (

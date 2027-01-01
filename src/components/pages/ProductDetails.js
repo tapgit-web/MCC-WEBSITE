@@ -7,12 +7,30 @@ import PdfViewerModal from "../common/PdfViewerModal";
 import EmfFeaturesApplications from "../common/EmfFeaturesApplications";
 import FlowRateTable from "../common/FlowRateTable";
 
+const getCategoryCataloguePdf = (product) => {
+  if (!product) return "";
+  const t = (product.type || "").trim().toLowerCase();
+  const tn = (product.typeName || "").trim().toLowerCase();
+  if (t === "flow measurement") return "/pdf/catalogues/flow-measurement.pdf";
+  if (t === "level measurement") return "/pdf/catalogues/level-measurement.pdf";
+  if (t === "pressure measurement") return "/pdf/catalogues/pressure-measurement.pdf";
+  if (t === "temperature measurement") return "/pdf/catalogues/temperature-measurement.pdf";
+  if (t === "condition monitoring" || t === "vibration monitoring") return "/pdf/catalogues/condition-monitoring.pdf";
+  if (t === "valve") {
+    if (tn.includes("ball")) return "/pdf/catalogues/ball-valves.pdf";
+    if (tn.includes("butterfly") || tn.includes("specialty")) return "/pdf/catalogues/butterfly-valves.pdf";
+    return "/pdf/catalogues/control-valves.pdf";
+  }
+  return "";
+};
+
 function ProductDetails() {
   const navigate = useNavigate();
   const { id } = useParams();
   const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
 
   const product = (products || []).find((p) => p && String(p.id) === String(id));
+  const resolvedPdf = product ? (product.pdf || getCategoryCataloguePdf(product)) : "";
 
   if (!product) {
     return (
@@ -114,7 +132,7 @@ function ProductDetails() {
                 )}
                 <div>
                   <dt>Catalogue PDF</dt>
-                  <dd>{product.pdf ? "Available for View & Download" : "Available on Request"}</dd>
+                  <dd>{resolvedPdf ? "Available for View & Download" : "Available on Request"}</dd>
                 </div>
               </dl>
             </div>
@@ -232,7 +250,7 @@ function ProductDetails() {
       <PdfViewerModal
         isOpen={isPdfModalOpen}
         onClose={() => setIsPdfModalOpen(false)}
-        pdfUrl={product.pdf}
+        pdfUrl={resolvedPdf}
         title={`${product.name} - Catalogue`}
         productName={product.name}
         productImage={product.image}
